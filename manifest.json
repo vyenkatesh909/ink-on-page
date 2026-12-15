@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Ink on Page",
+  "version": "1.0",
+  "description": "Write, draw and do rough work directly on top of any web page.",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "action": {
+    "default_title": "Ink on Page (Alt+Shift+D)",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "permissions": ["activeTab", "scripting"],
+  "background": { "service_worker": "background.js" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+D" },
+      "description": "Open or close Ink on the current page"
+    }
+  }
+}
