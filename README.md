@@ -12,7 +12,7 @@ Write, draw and do rough work directly on top of any web page. A browser extensi
 
 ## Install
 
-1. Download the ZIP from this repository's **Releases** page and unzip it.
+1. Download the ZIP from this repository's **Releases** page(https://github.com/vyenkatesh909/ink-on-page/releases/tag/v1.0) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`).
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select the folder that contains `manifest.json`.
